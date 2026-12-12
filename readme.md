@@ -13,7 +13,7 @@
 	<parent>
 		<groupId>com.github.thenestruo</groupId>
 		<artifactId>thenestruo-cli-parent</artifactId>
-		<version>4.0</version>
+		<version>2026.12</version>
 		<relativePath />
 	</parent>
 
